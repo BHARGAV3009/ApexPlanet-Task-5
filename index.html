@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Apex Store</title>
+</head>
+
+<body>
+    <header>
+        <h3 id="logo">Apex Store.</h3>
+        <div id="nav-items">
+            <i class="fa-solid fa-magnifying-glass" id="search-icon"></i>
+            <div class="search-close">
+                <input id="search-input" class="hide" type="text" placeholder="Search products">
+                <button id="close-search" class="hide">X</button>
+            </div>
+            <button id="cart-button">Cart (<span id="cart-items">0</span>)</button>
+        </div>
+    </header>
+
+    <main>
+        <nav id="products-container">
+            <button class="items active" data-tab="best-products"><span>
+                <img src="/assets/best-seller.png" alt="" loading="lazy">
+            </span>
+            <span>
+                <p>Best Seller</p>
+            </span>
+        </button>
+            <button class="items" data-tab="mobiles-tablets-section"><span>
+                <img src="/assets/mobiles.png" alt="" loading="lazy">
+            </span>
+            <span>
+                <p>Mobiles</p>
+            </span>
+        </button>
+            <button class="items" data-tab="fashion-section"><span>
+                <img src="/assets/fashion.png" alt="" loading="lazy">
+            </span>
+            <span>
+                <p>Fashion</p>
+            </span>
+        </button>
+            <button class="items" data-tab="electronics-section"><span>
+                <img src="/assets/electronics.png" alt="" loading="lazy">
+            </span>
+            <span>
+                <p>Electronics</p>
+            </span>
+        </button>
+            <button class="items" data-tab="tv-appliance-section"><span>
+                <img src="/assets/tv-appliance.png" alt="" loading="lazy">
+            </span>
+            <span>
+                <p>Appliances</p>
+            </span>
+        </button>
+            <button class="items" data-tab="beauty-products-section"><span>
+                <img src="/assets/beauty-products.png" alt="" loading="lazy">
+            </span>
+            <span>
+                <p>Beauty</p>
+            </span> 
+        </button>
+            <button class="items" data-tab="home-furnitures-section"><span>
+                <img src="/assets/home-furnitures.png" alt="" loading="lazy">
+            </span>
+            <span>
+                <p>Home&Furnitures</p>
+            </span></button>
+        </nav>
+
+        <div id="tabs-bar">
+            <section id="best-products" class="section"></section>
+            <section id="mobiles-tablets-section" class="section hide"></section>
+            <section id="fashion-section" class="section hide"></section>
+            <section id="electronics-section" class="section hide"></section>
+            <section id="tv-appliance-section" class="section hide"></section>
+            <section id="beauty-products-section" class="section hide"></section>
+            <section id="home-furnitures-section" class="section hide"></section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Apex Store. All rights reserved.</p>
+            <div class="footer-logo">
+                <p>ApexPlanet Software Pvt Ltd</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="overlay" class="hide">
+        <div class="modal">
+            <h2>CART ITEMS</h2>
+            <div class="modal-content" id="modal-content">    
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

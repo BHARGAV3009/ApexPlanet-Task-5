@@ -1,0 +1,86 @@
+{
+  "status": "success",
+  "totalCategories": 6,
+  "data": {
+    "categories": [
+      {
+        "id": "mobiles-tablets",
+        "title": "Mobiles & Tablets",
+        "products": [
+          { "id": "mt1", "name": "iPhone 15", "price": 79999, "rating": 4.8, "users": 1029, "description": "Apple iPhone 15 with powerful A16 chip, advanced camera system, and premium design.", "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600" },
+          { "id": "mt2", "name": "iphone 13 pro max", "price": 74999, "rating": 4.6, "users": 1105, "description": "Flagship Samsung smartphone with AMOLED display, pro-grade camera, and fast performance.", "image": "https://images.unsplash.com/photo-1678685888221-cda773a3dcdb?w=600" },
+          { "id": "mt3", "name": "OnePlus 12", "price": 64999, "rating": 4.5, "users": 1239, "description": "High-performance OnePlus phone with smooth display, fast charging, and clean UI.", "image": "https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=600" },
+          { "id": "mt4", "name": "Redmi Note 13 Pro", "price": 25999, "rating": 4.4, "users": 1079, "description": "Value-for-money smartphone with high-resolution camera and solid everyday performance.", "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600" },
+          { "id": "mt5", "name": "iphone 12", "price": 28999, "rating": 4.3, "users": 1094, "description": "Performance-focused phone with powerful processor and fast charging support.", "image": "https://images.unsplash.com/photo-1600541519467-937869997e34?w=600" },
+          { "id": "mt6", "name": "iPad 10th Gen", "price": 44999, "rating": 4.7, "users": 1459, "description": "Apple iPad with large display, smooth performance, and support for productivity apps.", "image": "https://images.unsplash.com/photo-1587033411391-5d9e51cce126?w=600" },
+          { "id": "mt7", "name": "Samsung Galaxy Tab S9", "price": 69999, "rating": 4.6, "users": 2529, "description": "Premium Android tablet with AMOLED display and flagship-level performance.", "image": "https://images.unsplash.com/photo-1585790050230-5dd28404ccb9?w=600" },
+          { "id": "mt8", "name": "Lenovo Tab P12", "price": 32999, "rating": 4.2, "users": 1596, "description": "Large-screen tablet ideal for media consumption and casual productivity.", "image": "https://images.unsplash.com/photo-1623126908029-58cb08a2b272?w=600" },
+          { "id": "mt9", "name": "Samsung Galaxy S21+", "price": 29999, "rating": 4.3, "users": 959, "description": "Slim and lightweight smartphone with clean Android experience and fast charging.", "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600" }
+        ]
+      },
+
+      {
+        "id": "fashion",
+        "title": "Fashion",
+        "products": [
+          { "id": "f1", "name": "Men Slim Fit Shirt", "price": 1499, "rating": 4.1, "users": 2145, "description": "Stylish slim-fit shirt suitable for office wear and casual outings.", "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" },
+          { "id": "f2", "name": "Men Denim Jeans", "price": 2499, "rating": 4.2, "users": 1896, "description": "Classic denim jeans with comfortable fit and durable fabric.", "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600" },
+          { "id": "f3", "name": "Men Sneakers", "price": 3999, "rating": 4.4, "users": 2784, "description": "Comfortable sneakers designed for daily wear and long walks.", "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600" },
+          { "id": "f4", "name": "Men Jacket", "price": 4999, "rating": 4.4, "users": 1389, "description": "Stylish jacket providing warmth and modern look.", "image": "https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0?w=600" },
+          { "id": "f5", "name": "Women Handbag", "price": 3599, "rating": 4.6, "users": 3127, "description": "Premium handbag with spacious compartments and elegant design.", "image": "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?w=600" }
+        ]
+      },
+
+      {
+        "id": "electronics",
+        "title": "Electronics",
+        "products": [
+          { "id": "e1", "name": "Wireless Mouse", "price": 999, "rating": 4.1, "users": 3240, "description": "Ergonomic wireless mouse with smooth tracking and long battery life.", "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=600" },
+          { "id": "e2", "name": "Mechanical Keyboard", "price": 4999, "rating": 4.6, "users": 2147, "description": "Mechanical keyboard with tactile keys for fast and accurate typing.", "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600" },
+          { "id": "e3", "name": "Power Bank 20000mAh", "price": 2499, "rating": 4.2, "users": 3561, "description": "High-capacity power bank for charging devices multiple times.", "image": "https://images.unsplash.com/photo-1632156752398-2b2cb4e6c907?w=600" },
+          { "id": "e4", "name": "USB-C Hub", "price": 1899, "rating": 4.1, "users": 1748, "description": "Multi-port USB-C hub for connecting multiple devices easily.", "image": "https://plus.unsplash.com/premium_photo-1761043248662-42f371ad31b4?w=600" },
+          { "id": "e5", "name": "Webcam HD", "price": 2799, "rating": 4.0, "users": 1224, "description": "HD webcam suitable for video calls and online meetings.", "image": "https://images.unsplash.com/photo-1623949556303-b0d17d198863?w=600" },
+          { "id": "e6", "name": "Portable Speaker", "price": 3499, "rating": 4.5, "users": 2659, "description": "Compact speaker delivering powerful sound with wireless connectivity.", "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600" }
+        ]
+      },
+
+      {
+        "id": "tv-appliance",
+        "title": "TV & Appliances",
+        "products": [
+          { "id": "tv1", "name": "55-inch Smart TV", "price": 54999, "rating": 4.6, "users": 1843, "description": "Large smart TV with high-resolution display and streaming support.", "image": "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=600" },
+          { "id": "tv2", "name": "Washing Machine Front Load", "price": 37999, "rating": 4.3, "users": 1976, "description": "Front-load washing machine with multiple wash programs.", "image": "https://images.unsplash.com/photo-1626806819282-2c1dc01a5e0c?w=600" },
+          { "id": "tv3", "name": "Microwave Oven", "price": 15999, "rating": 4.2, "users": 1432, "description": "Microwave oven suitable for quick heating and cooking.", "image": "https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=600" },
+          { "id": "tv4", "name": "Water Purifier", "price": 18999, "rating": 4.4, "users": 2685, "description": "Advanced water purifier ensuring safe and clean drinking water.", "image": "https://images.unsplash.com/photo-1616996691973-0560486764f7?w=600" },
+          { "id": "tv5", "name": "Vacuum Cleaner", "price": 12999, "rating": 4.3, "users": 1321, "description": "Powerful vacuum cleaner for efficient home cleaning.", "image": "https://images.unsplash.com/photo-1722710070534-e31f0290d8de?w=600" }
+        ]
+      },
+
+      {
+        "id": "home-furnitures",
+        "title": "Home & Furnitures",
+        "products": [
+          { "id": "h1", "name": "Sofa Chair Set", "price": 45999, "rating": 4.6, "users": 1547, "description": "Comfortable sofa set with premium cushioning and fabric.", "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600" },
+          { "id": "h2", "name": "Queen Size Bed", "price": 38999, "rating": 4.5, "users": 1984, "description": "Spacious queen-size bed with sturdy wooden frame.", "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600" },
+          { "id": "h3", "name": "Dining Table", "price": 29999, "rating": 4.4, "users": 1421, "description": "Elegant dining table suitable for family gatherings.", "image": "https://plus.unsplash.com/premium_photo-1675744019321-f90d6d719da7?w=600" },
+          { "id": "h4", "name": "Coffee Table", "price": 5999, "rating": 4.1, "users": 1174, "description": "Minimal coffee table suitable for modern living rooms.", "image": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=600" },
+          { "id": "h5", "name": "Sofa Set", "price": 12999, "rating": 4.3, "users": 2068, "description": "Comfortable sofa set with premium cushioning and fabric..", "image": "https://images.unsplash.com/photo-1549187774-b4e9b0445b41?w=600" },
+          { "id": "h6", "name": "King Size Bet", "price": 8999, "rating": 4.2, "users": 2243, "description": "Study table with spacious surface for work and study.", "image": "https://images.unsplash.com/photo-1540518614846-7eded433c457?w=600" }
+        ]
+      },
+
+      {
+        "id": "beauty-products",
+        "title": "Beauty Products",
+        "products": [
+          { "id": "b1", "name": "Face Wash", "price": 399, "rating": 4.2, "users": 4123, "description": "Gentle face wash suitable for daily skin cleansing.", "image": "https://images.unsplash.com/photo-1580870069867-74c57ee1bb07?w=600" },
+          { "id": "b2", "name": "Lipstick", "price": 899, "rating": 4.1, "users": 2456, "description": "Long-lasting lipstick with rich color and smooth finish.", "image": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600" },
+          { "id": "b3", "name": "Perfume", "price": 1999, "rating": 4.5, "users": 2749, "description": "Long-lasting perfume with refreshing fragrance.", "image": "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=600" },
+          { "id": "b4", "name": "Sun Screen", "price": 499, "rating": 4.0, "users": 3012, "description": "Nourishing hair oil that strengthens and adds shine.", "image": "https://images.unsplash.com/photo-1598662972299-5408ddb8a3dc?w=600" },
+          { "id": "b5", "name": "Makeup Kit", "price": 2999, "rating": 4.4, "users": 1937, "description": "Complete makeup kit suitable for daily and party use.", "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600" },
+          { "id": "b6", "name": "Face Serum", "price": 1299, "rating": 4.3, "users": 2174, "description": "Lightweight face serum for hydration and skin repair.", "image": "https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=600" }
+        ]
+      }
+    ]
+  }
+}
